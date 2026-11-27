@@ -18,9 +18,9 @@
 </br>
 
 <div align="center">
-![](./profile/top-langs.svg)
-![](./profile/stats.svg)
-![](./profile/streak.svg)
+![](.github/workflows/update-stats.yml/profile/top-langs.svg)
+![](.github/workflows/update-stats.yml/profile/stats.svg)
+![](.github/workflows/update-stats.yml/profile/streak.svg)
 </div>
 
 ![](https://github-profile-trophy.vercel.app/?username=VismithaG&theme=radical&no-frame=false&no-bg=false&margin-w=4)
