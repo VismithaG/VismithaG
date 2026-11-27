@@ -27,10 +27,8 @@
 
 ![](https://github-profile-trophy.vercel.app/?username=VismithaG&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ![](https://github-contributor-stats.vercel.app/api?username=VismithaG&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 [![](https://komarev.com/ghpvc/?username=VismithaG&icon=0&color=blue)](https://visitcount.itsvg.in)
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
