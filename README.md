@@ -18,9 +18,11 @@
 </br>
 
 <div align="center">
-![](.profile/top-langs.svg)
-![](.profile/stats.svg)
-![](.profile/streak.svg)
+  
+  ![](.profile/top-langs.svg)
+  ![](.profile/stats.svg)
+  ![](.profile/streak.svg)
+  
 </div>
 
 ![](https://github-profile-trophy.vercel.app/?username=VismithaG&theme=radical&no-frame=false&no-bg=false&margin-w=4)
@@ -29,4 +31,4 @@
 
 ![](https://github-contributor-stats.vercel.app/api?username=VismithaG&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-[![](https://komarev.com/ghpvc/?username=VismithaG&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=VismithaG&icon=0&color=blue)](https://visitcount.itsvg.in)
